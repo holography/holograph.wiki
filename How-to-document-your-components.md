@@ -42,10 +42,10 @@ Good old regular markdown. Holograph uses [meta-marked](https://www.npmjs.com/pa
 ### Examples
 Examples are marked with a type. Generally, examples will use `html_example`. Support for other and custom types will be added to Holograph at a later date.
 
-## Examples in markup
+## Putting examples in markup tables
 Holograph also allows HTML examples within markup. This can be useful for small elements with variations, such as buttons.
 
-A markdown table with example elements in one column and a reference of required classes in another:
+Here is a markdown table with the elements to display in one column and a reference of required classes in another:
 
 ```
 Button                                              | Class
