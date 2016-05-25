@@ -1,4 +1,6 @@
-Holograph allows creation of colour palettes from your stylesheets (`.css`, `.scss`, `.sass`, `.less`, `.styl`). This feature is unique to Holograph and is not found in Ruby Hologram.
+Holograph allows creation of colour palettes from your stylesheets (`.css`, `.scss`, `.sass`, `.less`, `.styl`).
+
+This feature is unique to Holograph and is not found in Ruby Hologram.
 
 ## Example output
 
