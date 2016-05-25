@@ -4,7 +4,7 @@ Holograph allows creation of colour palettes from your stylesheets (`.css`, `.sc
 
 ## Example output
 
-![colour palette example](https://raw.githubusercontent.com/blongden/holograph/master/docs/example-palettes.png)
+![colour palette example](https://raw.githubusercontent.com/holography/holograph/master/docs/example-palettes.png)
 
 ## Adding your palettes
 
