@@ -57,3 +57,6 @@ Button                                              | Class
 
 This will display as follows:
 ![examples in markdown](https://raw.githubusercontent.com/holography/holograph/master/docs/example-markdown-table.png)
+
+## Also see
+For more information and syntax for these comments, see [documenting your styles and components](https://github.com/trulia/hologram#documenting-your-styles-and-components) in the Hologram repo.
