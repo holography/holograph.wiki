@@ -24,7 +24,7 @@ Palettes take your colour variable declarations and convert them to swatches in 
     $grey: #ccc;                // hg-palette: Monochrome
     $black: #000000;            // hg-palette: Monochrome
 
-## Using palettes with vanilla CSS
+## Defining palettes in vanilla CSS
 
 Vanilla CSS does not use variables and the above variable declaration syntax is not valid CSS. However, it may still be useful to have a palette reference.
 
