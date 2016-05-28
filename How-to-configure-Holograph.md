@@ -6,7 +6,7 @@ Holograph will run from same directory where the config file resides: all paths 
 * **`global_title`**: Title for your Holograph instance. Appears at the top of your style guide. String.
 * **`source`**: The relative path(s) to your source files (usually uncompiled files). Accepts either a single value or an array.
 * **`destination`**: The relative path to the destination where Holograph will be built.
-* **`documentation_assets`**: The relative path to Holograph-specific assets relative to your config file (styles and scripts). Usually `./node_modules/holograph/assets`.
+* **`documentation_assets`**: The relative path to Holograph-specific assets (styles and scripts) relative to your config file. Usually `./node_modules/holograph/assets`.
 * **`dependencies`**: A list of relative paths to the compiled CSS and JS that you are documenting. These files will be copied over into the documentation output directory. List.
 * **`css_include`**: A list of relative paths to the compiled CSS and JS that you are documenting. These files will be copied over into the documentation output directory. List.
 
